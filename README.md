@@ -8,7 +8,7 @@ Every `WebSearch`/`WebFetch` in Claude Code consumes 5,000–20,000 context toke
 
 ```bash
 # Install
-git clone https://github.com/YOUR_USER/gemini-research.git
+git clone https://github.com/MichaelGagnon13/gemini-research.git
 cd gemini-research
 pip3 install --user -e .
 
@@ -135,7 +135,7 @@ Chaque `WebSearch`/`WebFetch` dans Claude Code consomme 5 000 à 20 000 tokens. 
 ### Installation rapide
 
 ```bash
-git clone https://github.com/YOUR_USER/gemini-research.git
+git clone https://github.com/MichaelGagnon13/gemini-research.git
 cd gemini-research
 pip3 install --user -e .
 gemini-research --setup   # Clé API gratuite: https://aistudio.google.com/apikey
