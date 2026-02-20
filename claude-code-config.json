@@ -1,0 +1,8 @@
+{
+  "_comment": "Add this under mcpServers in your .claude.json project config",
+  "gemini-research": {
+    "type": "stdio",
+    "command": "python3",
+    "args": ["/path/to/gemini-research/mcp_server/server.py"]
+  }
+}
