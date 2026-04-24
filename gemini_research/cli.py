@@ -27,10 +27,11 @@ def setup_interactive() -> None:
 
     # Quick validation
     try:
-        import google.generativeai as genai
-        genai.configure(api_key=key)
-        model = genai.GenerativeModel("gemini-2.0-flash")
-        resp = model.generate_content("Say OK")
+        from google import genai
+        client = genai.Client(api_key=key)
+        resp = client.models.generate_content(
+            model="gemini-2.5-flash", contents="Say OK"
+        )
         print(f"Validation: {resp.text.strip()}")
     except Exception as e:
         print(f"Warning: validation failed ({e}). Check your key.")
